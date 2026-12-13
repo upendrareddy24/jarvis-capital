@@ -4,12 +4,13 @@ Kev System One, 3-12M Black-Scholes Options, and the Top-5 Council Finalizer.
 
 from __future__ import annotations
 
+import json
 import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from typing import Any
 
-from .config import DEFAULT_DATABASE_PATH, DEFAULT_UNIVERSE_PATH, OptionRules, ScanConfig
+from .config import DEFAULT_DATABASE_PATH, DEFAULT_SEED_BOARD_PATH, DEFAULT_UNIVERSE_PATH, OptionRules, ScanConfig
 from .data import ResearchDataGateway
 from .models import (
     AssetType,
@@ -387,4 +388,8 @@ def get_or_hydrate_latest_board() -> dict[str, Any]:
         board = build_board_from_scan(scan, macro, gateway, fetch_sec=True, fetch_options=True)
         ledger.save_board(scan.run_id, scan.generated_at.isoformat(), board)
         return board
+    if DEFAULT_SEED_BOARD_PATH.exists():
+        seed = json.loads(DEFAULT_SEED_BOARD_PATH.read_text(encoding="utf-8"))
+        ledger.save_board(seed["run_id"], seed["generated_at"], seed)
+        return seed
     return run_live_council_scan(limit=60, include_options=True, include_sec=True)

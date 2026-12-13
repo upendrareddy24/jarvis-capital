@@ -7,6 +7,7 @@ share.
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -14,7 +15,13 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT_DIR / "data"
 DEFAULT_UNIVERSE_PATH = DATA_DIR / "universe_seed.csv"
-DEFAULT_DATABASE_PATH = DATA_DIR / "jarvis_v5.db"
+DEFAULT_SEED_BOARD_PATH = DATA_DIR / "seed_board.json"
+DEFAULT_DATABASE_PATH = Path(
+    os.getenv(
+        "JARVIS_DB_PATH",
+        "/tmp/jarvis_v5.db" if os.getenv("VERCEL") else str(DATA_DIR / "jarvis_v5.db"),
+    )
+)
 
 
 @dataclass(frozen=True)

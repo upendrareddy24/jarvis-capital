@@ -114,6 +114,10 @@ def trigger_scan(req: ScanRequest) -> dict[str, Any]:
             with _SCAN_LOCK:
                 _SCAN_STATE["running"] = False
 
+    if os.getenv("VERCEL"):
+        _worker()
+        return {"accepted": True, "message": "Live market scan completed.", "status": _SCAN_STATE}
+
     thread = threading.Thread(target=_worker, daemon=True)
     thread.start()
     return {"accepted": True, "message": "Live market scan started.", "status": _SCAN_STATE}
