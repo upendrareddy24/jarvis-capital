@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #070b12;
+    --bg-surface: rgba(15, 23, 38, 0.72);
+    --bg-surface-solid: #0f1726;
+    --bg-elevated: rgba(23, 33, 54, 0.85);
+    --border-subtle: rgba(255, 255, 255, 0.09);
+    --border-strong: rgba(255, 255, 255, 0.18);
+    --text-primary: #f4f6fb;
+    --text-secondary: #a3b1cc;
+    --text-muted: #70809d;
+    --accent-emerald: #2dd4bf;
+    --accent-gold: #eab308;
+    --accent-indigo: #818cf8;
+    --accent-crimson: #f87171;
+  }
+
+  html.theme-light {
+    --bg-canvas: #f5f3ed;
+    --bg-surface: rgba(255, 255, 255, 0.92);
+    --bg-surface-solid: #ffffff;
+    --bg-elevated: #efece3;
+    --border-subtle: rgba(15, 23, 42, 0.12);
+    --border-strong: rgba(15, 23, 42, 0.24);
+    --text-primary: #111827;
+    --text-secondary: #374151;
+    --text-muted: #6b7280;
+    --accent-emerald: #047857;
+    --accent-gold: #b45309;
+    --accent-indigo: #4338ca;
+    --accent-crimson: #b91c1c;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(20px);
+}
+
+.ambient-mesh {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(45, 212, 191, 0.10), transparent 36%),
+    radial-gradient(circle at 86% 12%, rgba(99, 102, 241, 0.10), transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(234, 179, 8, 0.06), transparent 42%);
+}
+
+html.theme-light .ambient-mesh {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(4, 120, 87, 0.06), transparent 38%),
+    radial-gradient(circle at 86% 12%, rgba(67, 56, 202, 0.05), transparent 38%);
+}

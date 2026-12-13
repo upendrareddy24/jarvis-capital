@@ -1,0 +1,90 @@
+ticker,name,asset_type,sector,industry,leveraged_or_inverse,otc,enabled
+SPY,SPDR S&P 500 ETF Trust,etf,Market,Broad Market,false,false,true
+QQQ,Invesco QQQ Trust,etf,Market,Large Cap Growth,false,false,true
+IWM,iShares Russell 2000 ETF,etf,Market,Small Cap,false,false,true
+DIA,SPDR Dow Jones Industrial Average ETF Trust,etf,Market,Large Cap Value,false,false,true
+XLK,Technology Select Sector SPDR Fund,etf,Technology,Sector ETF,false,false,true
+XLC,Communication Services Select Sector SPDR Fund,etf,Communication Services,Sector ETF,false,false,true
+XLY,Consumer Discretionary Select Sector SPDR Fund,etf,Consumer Discretionary,Sector ETF,false,false,true
+XLP,Consumer Staples Select Sector SPDR Fund,etf,Consumer Staples,Sector ETF,false,false,true
+XLF,Financial Select Sector SPDR Fund,etf,Financials,Sector ETF,false,false,true
+XLV,Health Care Select Sector SPDR Fund,etf,Health Care,Sector ETF,false,false,true
+XLI,Industrial Select Sector SPDR Fund,etf,Industrials,Sector ETF,false,false,true
+XLE,Energy Select Sector SPDR Fund,etf,Energy,Sector ETF,false,false,true
+XLB,Materials Select Sector SPDR Fund,etf,Materials,Sector ETF,false,false,true
+XLU,Utilities Select Sector SPDR Fund,etf,Utilities,Sector ETF,false,false,true
+XLRE,Real Estate Select Sector SPDR Fund,etf,Real Estate,Sector ETF,false,false,true
+SMH,VanEck Semiconductor ETF,etf,Technology,Semiconductors,false,false,true
+SOXX,iShares Semiconductor ETF,etf,Technology,Semiconductors,false,false,true
+IGV,iShares Expanded Tech-Software Sector ETF,etf,Technology,Software,false,false,true
+XBI,SPDR S&P Biotech ETF,etf,Health Care,Biotechnology,false,false,true
+IBB,iShares Biotechnology ETF,etf,Health Care,Biotechnology,false,false,true
+KRE,SPDR S&P Regional Banking ETF,etf,Financials,Regional Banks,false,false,true
+XRT,SPDR S&P Retail ETF,etf,Consumer Discretionary,Retail,false,false,true
+ITA,iShares U.S. Aerospace & Defense ETF,etf,Industrials,Aerospace & Defense,false,false,true
+URA,Global X Uranium ETF,etf,Energy,Uranium,false,false,true
+COPX,Global X Copper Miners ETF,etf,Materials,Copper,false,false,true
+GLD,SPDR Gold Shares,etf,Commodities,Gold,false,false,true
+SLV,iShares Silver Trust,etf,Commodities,Silver,false,false,true
+TLT,iShares 20+ Year Treasury Bond ETF,etf,Fixed Income,Treasury,false,false,true
+HYG,iShares iBoxx High Yield Corporate Bond ETF,etf,Fixed Income,High Yield,false,false,true
+LQD,iShares iBoxx Investment Grade Corporate Bond ETF,etf,Fixed Income,Investment Grade,false,false,true
+AAPL,Apple Inc.,stock,Technology,Consumer Electronics,false,false,true
+MSFT,Microsoft Corporation,stock,Technology,Software,false,false,true
+NVDA,NVIDIA Corporation,stock,Technology,Semiconductors,false,false,true
+AVGO,Broadcom Inc.,stock,Technology,Semiconductors,false,false,true
+AMD,Advanced Micro Devices Inc.,stock,Technology,Semiconductors,false,false,true
+ANET,Arista Networks Inc.,stock,Technology,Networking,false,false,true
+ORCL,Oracle Corporation,stock,Technology,Software,false,false,true
+CRM,Salesforce Inc.,stock,Technology,Software,false,false,true
+NOW,ServiceNow Inc.,stock,Technology,Software,false,false,true
+PANW,Palo Alto Networks Inc.,stock,Technology,Cybersecurity,false,false,true
+CRWD,CrowdStrike Holdings Inc.,stock,Technology,Cybersecurity,false,false,true
+PLTR,Palantir Technologies Inc.,stock,Technology,Software,false,false,true
+VRT,Vertiv Holdings Co.,stock,Industrials,Electrical Equipment,false,false,true
+GOOGL,Alphabet Inc.,stock,Communication Services,Internet Content,false,false,true
+META,Meta Platforms Inc.,stock,Communication Services,Internet Content,false,false,true
+NFLX,Netflix Inc.,stock,Communication Services,Entertainment,false,false,true
+AMZN,Amazon.com Inc.,stock,Consumer Discretionary,Internet Retail,false,false,true
+TSLA,Tesla Inc.,stock,Consumer Discretionary,Automobiles,false,false,true
+HD,Home Depot Inc.,stock,Consumer Discretionary,Home Improvement,false,false,true
+BKNG,Booking Holdings Inc.,stock,Consumer Discretionary,Travel Services,false,false,true
+COST,Costco Wholesale Corporation,stock,Consumer Staples,Discount Stores,false,false,true
+WMT,Walmart Inc.,stock,Consumer Staples,Discount Stores,false,false,true
+PG,Procter & Gamble Company,stock,Consumer Staples,Household Products,false,false,true
+LLY,Eli Lilly and Company,stock,Health Care,Drug Manufacturers,false,false,true
+UNH,UnitedHealth Group Inc.,stock,Health Care,Managed Care,false,false,true
+ISRG,Intuitive Surgical Inc.,stock,Health Care,Medical Devices,false,false,true
+TMO,Thermo Fisher Scientific Inc.,stock,Health Care,Diagnostics,false,false,true
+ABT,Abbott Laboratories,stock,Health Care,Medical Devices,false,false,true
+JPM,JPMorgan Chase & Co.,stock,Financials,Banks,false,false,true
+GS,Goldman Sachs Group Inc.,stock,Financials,Capital Markets,false,false,true
+MS,Morgan Stanley,stock,Financials,Capital Markets,false,false,true
+BLK,BlackRock Inc.,stock,Financials,Asset Management,false,false,true
+V,Visa Inc.,stock,Financials,Financial Services,false,false,true
+MA,Mastercard Inc.,stock,Financials,Financial Services,false,false,true
+GEV,GE Vernova Inc.,stock,Industrials,Electrical Equipment,false,false,true
+ETN,Eaton Corporation plc,stock,Industrials,Electrical Equipment,false,false,true
+PWR,Quanta Services Inc.,stock,Industrials,Engineering & Construction,false,false,true
+GE,GE Aerospace,stock,Industrials,Aerospace & Defense,false,false,true
+CAT,Caterpillar Inc.,stock,Industrials,Farm & Heavy Construction,false,false,true
+DE,Deere & Company,stock,Industrials,Farm & Heavy Construction,false,false,true
+RTX,RTX Corporation,stock,Industrials,Aerospace & Defense,false,false,true
+LMT,Lockheed Martin Corporation,stock,Industrials,Aerospace & Defense,false,false,true
+XOM,Exxon Mobil Corporation,stock,Energy,Oil & Gas Integrated,false,false,true
+CVX,Chevron Corporation,stock,Energy,Oil & Gas Integrated,false,false,true
+COP,ConocoPhillips,stock,Energy,Oil & Gas Exploration,false,false,true
+SLB,SLB Limited,stock,Energy,Oil & Gas Equipment,false,false,true
+FCX,Freeport-McMoRan Inc.,stock,Materials,Copper,false,false,true
+NEM,Newmont Corporation,stock,Materials,Gold,false,false,true
+LIN,Linde plc,stock,Materials,Specialty Chemicals,false,false,true
+APD,Air Products and Chemicals Inc.,stock,Materials,Specialty Chemicals,false,false,true
+CEG,Constellation Energy Corporation,stock,Utilities,Independent Power Producers,false,false,true
+VST,Vistra Corp.,stock,Utilities,Independent Power Producers,false,false,true
+NEE,NextEra Energy Inc.,stock,Utilities,Utilities Renewable,false,false,true
+DUK,Duke Energy Corporation,stock,Utilities,Regulated Electric,false,false,true
+EQIX,Equinix Inc.,stock,Real Estate,Data Center REIT,false,false,true
+AMT,American Tower Corporation,stock,Real Estate,Specialty REIT,false,false,true
+PLD,Prologis Inc.,stock,Real Estate,Industrial REIT,false,false,true
+BABA,Alibaba Group Holding Limited,adr,Consumer Discretionary,Internet Retail,false,false,true
+TSM,Taiwan Semiconductor Manufacturing Co. Ltd.,adr,Technology,Semiconductors,false,false,true
